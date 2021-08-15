@@ -2,6 +2,7 @@
 
 
 
+
 ## Constants
 ### Math constants
 Euler Number: **e**
@@ -15,81 +16,90 @@ Current date and time: **DateTime.Now***
 
 Returns the absolute value of a number.
 
->`Abs(number)` or `Abs(Array<number>)`
+>`Abs(number)`
+>`Abs(Array<number>)`
 >
 >Example:
->> Abs(-1) 
+>> `Abs(-1)`
 >> => 1
 >
->> Abs(2)
+>> `Abs(2)`
 >>=> 2
 >
->>Abs([-3,4])
+>>`Abs([-3,4])`
 >>=> [3,4]
 
 Returns the angle whose cosine is the specified number.
 
->`ACos(number)` or `ACos(Array<number>)`
+>`ACos(number)`
+>`ACos(Array<number>)`
 >
 > Example:
 >
->> ACos(0)
+>> `ACos(0)`
 >> => 1
 >
->> ACos([0, 0.5])
+>> `ACos([0, 0.5])`
 >> => [1, 1.04719755]
 
 Returns the angle whose hyperbolic cosine is the specified number.
->`ACosH(number)` or `ACosH(Array<number>)`
+>`ACosH(number)`
+>`ACosH(Array<number>)`
 >
 > Example:
 >
->> ACosH(1)
+>> `ACosH(1)`
 >>=> 0
 >
->> ACosH([1,2]
+>> `ACosH([1,2])`
 >> => [0, 1.316...]
 
 Returns the angle whose sine is the specified number.
->`ASin(number)` or `ASin(Array<number>)`
+>`ASin(number)`
+>`ASin(Array<number>)`
 >
 > Example:
 >
->>ASin(0)
+>>`ASin(0)`
 >>=> 0
 >
->>ASin([0, 0.5])
+>>`ASin([0, 0.5])`
 >>=> [0, 0.5235...]
 
 Returns the angle whose hyperbolic sine is the specified number.
->`ASinH(number)` or `ASinH(Array<number>)`
+>`ASinH(number)`
+>`ASinH(Array<number>)`
 >
 > Example:
 >
->>ASinH(0)
+>>`ASinH(0)`
 >>=> 0
 >
->>ASinH([0, 1])
+>>`ASinH([0, 1])`
 >>=> [0, 0.8813...]
 
 Returns the angle whose tangent is the specified number.
->`ATan(number)` or `ATan(Array<number>)`
+>`ATan(number)`
+>`ATan(Array<number>)`
 >
 > Example:
 >
->>ATan(0)
+>>`ATan(0)`
 >>=> 0
 >
->>ATan([0, 1])
+>>`ATan([0, 1])`
 >> => [0, 0.7853...]
 
 Returns the angle whose tangent is the quotient of two specified numbers.
->`ATan2(number, number)` or `ATan2(Array<number>, number)` or `ATan2(number, Array<number>)` or `ATan2(Array<number>, Array<number>)`
+>`ATan2(number, number)`
+>`ATan2(Array<number>, number)`
+>`ATan2(number, Array<number>)`
+>`ATan2(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`ATan2(number, number)` 
->> =>
+>>`ATan2(1, 1)` 
+>> => 0.78539816339744828
 >
 >>`ATan2(Array<number>, number)`
 >> =>
@@ -101,67 +111,78 @@ Returns the angle whose tangent is the quotient of two specified numbers.
 >> =>
 
 Returns the angle whose hyperbolic tangent is the specified number.
->`ATanH(number)` or `ATanH(Array<number>)`
+>`ATanH(number)`
+>`ATanH(Array<number>)`
 >
 > Example:
 >
->>`ATanH(number)`
->> =>
+>>`ATanH(0.5)`
+>> => 0.54930614433405489
 >
 >>`ATanH(Array<number>)`
 >> =>
 
 Returns the cube root of a specified number.
->`Cbrt(number)` or `Cbrt(Array<number>)`
+>`Cbrt(number)`
+>`Cbrt(Array<number>)`
 >
 > Example:
 >
->>`Cbrt(number)`
->> =>
+>>`Cbrt(27)`
+>> => 3
 >
 >>`Cbrt(Array<number>)`
 >> =>
 
 Returns the cosine of the specified angle.
->`Cos(number)` or `Cos(Array<number>)`
+>`Cos(number)`
+>`Cos(Array<number>)`
 >
 > Example:
 >
->>`Cos(number)`
->> =>
+>>`Cos(1)`
+>> => 0.54030230586813977
 >
 >>`Cos(Array<number>)`
 >> =>
 
 Returns the hyperbolic cosine of the specified angle.
->`CosH(number)` or `CosH(Array<number>)`
+>`CosH(number)`
+>`CosH(Array<number>)`
 >
 > Example:
 >
->>`CosH(number)`
->> =>
+>>`CosH(1)`
+>> => 1.5430806348152437
 >
 >>`CosH(Array<number>)`
 >> =>
 
 Returns the smallest integral value that is greater than or equal to the specified decimal number.
->`Ceilling(number)` or `Ceilling(Array<number>)`
+>`Ceilling(number)`
+>`Ceilling(Array<number>)`
 >
 > Example:
 >
->>`Ceilling(number)`
->> =>
+>>`Ceilling(1.1)`
+>> => 2.0
 >
 >>`Ceilling(Array<number>)`
 >> =>
 
 Returns `value` clamped to the inclusive range of `min` and `max`.
->`Clamp(number, number, number)` or `Clamp(Array<number>, number, number)` or `Clamp(number, Array<number>, number)` or `Clamp(number, number, Array<number>)` or `Clamp(Array<number>, Array<number>, number)` or `Clamp(number, Array<number>, Array<number>)` or `Clamp(Array<number>, Array<number>, Array<number>)`
+>`Clamp(number, number, number)`
+>`Clamp(Array<number>, number, number)`
+>`Clamp(number, Array<number>, number)`
+>`Clamp(number, number, Array<number>)`
+>`Clamp(Array<number>, Array<number>, number)`
+>`Clamp(number, Array<number>, Array<number>)`
+>`Clamp(Array<number>, Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Clamp(number, number, number)`
->> =>
+>>`Clamp(1, 10, 20)`
+>> => 10
 >
 >>`Clamp(number, number, number)`
 >> =>
@@ -182,45 +203,51 @@ Returns `value` clamped to the inclusive range of `min` and `max`.
 >> =>
 
 
->`CrossSum(number)` or `CrossSum(Array<number>)`
+>`CrossSum(number)`
+>`CrossSum(Array<number>)`
 >
 > Example:
 >
->>`CrossSum(number)`
->> =>
+>>`CrossSum(1800)`
+>> => 9
 >
 >>`CrossSum(number)`
 >> =>
 
 Returns **e** raised to the specified power.
->`Exp(number)` or `Exp(Array<number>)`
+>`Exp(number)`
+>`Exp(Array<number>)`
 >
 > Example:
 >
->>`Exp(number)`
->> =>
+>>`Exp(2)`
+>> => 7.38905609893065
 >
 >>`Exp(number)`
 >> =>
 
 Returns the largest integral value less than or equal to the specified decimal number.
->`Floor(number)` or `Floor(Array<number>)`
+>`Floor(number)`
+>`Floor(Array<number>)`
 >
 > Example:
 >
->>`Floor(number)`
->> =>
+>>`Floor(1.1)`
+>> => 1.0
 >
 >>`Floor(number)`
 >> =>
 
 Returns the natural (base **e**) logarithm of a specified number.
->`Log(number, number)` or `Log(Array<number>, number)` or `Log(number, Array<number>)` or `Log(Array<number>, Array<number>)`
+>`Log(number, number)`
+>`Log(Array<number>, number)`
+>`Log(number, Array<number>)`
+>`Log(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Log(number, number)`
->> =>
+>>`Log(12, 2)`
+>> => 3.5849625007211561
 >
 >>`Log(number, number)`
 >> =>
@@ -232,37 +259,40 @@ Returns the natural (base **e**) logarithm of a specified number.
 >> =>
 
 Returns the base 2 logarithm of a specified number.
->`Log2(number)` or `Log2(Array<number>)`
+>`Log2(number)`
+>`Log2(Array<number>)`
 >
 > Example:
 >
->>`Log2(number)`
->>=>
+>>`Log2(12)`
+>>=> 3.5849625007211561
 >
 >>`Log2(number)`
 >>=>
 
 Returns the base 10 logarithm of a specified number.
->`Log10(number)` or `Log10(Array<number>)`
+>`Log10(number)`
+>`Log10(Array<number>)`
 >
 > Example:
 >
->>`Log10(number)`
->> =>
+>>`Log10(12)`
+>> => 1.0791812460476249
 >
 >>`Log10(number)`
 >> =>
 
 Returns the larger of two or more decimal numbers.
->`Max(Array<number>)` or `Max(number, number)`
+>`Max(Array<number>)`
+>`Max(number, number)`
 >
 > Example:
 >
 >>`Max(Array<number>)`
 >> =>
 >
->>`Max(number, number)`
->> =>
+>>`Max(2, 3)`
+>> => 3
 
 Returns the smaller of two or more decimal numbers.
 >`Min(Array<number>)`
@@ -273,16 +303,19 @@ Returns the smaller of two or more decimal numbers.
 >>`Min(Array<number>)` 
 >> =>
 >
->>`Min(number, number)`
->> =>
+>>`Min(2, 3)`
+>> => 2
 
 Returns a specified number raised to the specified power.
->`Pow(number, number)`  or `Pow(Array<number>, number)`  or `Pow(number, Array<number>)`  or `Pow(Array<number>, Array<number>)`
+>`Pow(number, number)`
+>`Pow(Array<number>, number)`
+>`Pow(number, Array<number>)`
+>`Pow(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Pow(number, number)`
->> =>
+>>`Pow(3, 2)`
+>> => 9
 >
 >>`Pow(number, number)`
 >> =>
@@ -294,23 +327,27 @@ Returns a specified number raised to the specified power.
 >> =>
 
 Rounds a decimal value to the nearest integral value, and rounds midpoint values to the nearest even number.
->`Round(number)` or `Round(Array<number>)`
+>`Round(number)`
+>`Round(Array<number>)`
 >
 > Example:
 >
->>`Round(number)` 
->> =>
+>>`Round(2.2)` 
+>> => 2.0
 >
 >>`Round(number)` 
 >> =>
 
 Rounds a decimal value to a specified number of fractional digits, and rounds midpoint values to the nearest even number.
->`Round(number, number)` or `Round(Array<number>, number)` or `Round(number, Array<number>)` or `Round(Array<number>, Array<number>)`
+>`Round(number, number)`
+>`Round(Array<number>, number)`
+>`Round(number, Array<number>)`
+>`Round(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Round(number, number)`
->> =>
+>>`Round(2.234, 2)`
+>> => 2.23
 >
 >>`Round(number, number)`
 >> =>
@@ -321,12 +358,15 @@ Rounds a decimal value to a specified number of fractional digits, and rounds mi
 >>`Round(number, number)`
 >> =>
 
->`Root(number, number)` or `Root(Array<number>, number)` or `Root(number, Array<number>)` or `Root(Array<number>, Array<number>)`
+>`Root(number, number)`
+>`Root(Array<number>, number)`
+>`Root(number, Array<number>)`
+>`Root(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Root(number, number)`
->> =>
+>>`Root(9, 2)`
+>> => 3
 >
 >>`Root(number, number)`
 >> =>
@@ -338,67 +378,73 @@ Rounds a decimal value to a specified number of fractional digits, and rounds mi
 >> =>
 
 Returns the sine of the specified angle.
->`Sin(number)` or `Sin(Array<number>)`
+>`Sin(number)`
+>`Sin(Array<number>)`
 >
 > Example:
 >
->>`Sin(number)`
->> =>
+>>`Sin(1)`
+>> => 0.8414709848078965
 >
 >>`Sin(number)`
 >> =>
 
 Returns the hyperbolic sine of the specified angle.
->`SinH(number)` or `SinH(Array<number>)`
+>`SinH(number)`
+>`SinH(Array<number>)`
 >
 > Example:
 >
->>`SinH(number)`
->> =>
+>>`SinH(1)`
+>> => 1.1752011936438014
 >
 >>`SinH(number)`
 >> =>
 
 Returns the square root of a specified number.
->`Sqrt(number)` or `Sqrt(Array<number>)`
+>`Sqrt(number)`
+>`Sqrt(Array<number>)`
 >
 > Example:
 >
->>`Sqrt(number)`
->> =>
+>>`Sqrt(16)`
+>> => 4
 >
 >>`Sqrt(number)`
 >> =>
 
 Returns the tangent of the specified angle.
->`Tan(number)` or `Tan(Array<number>)`
+>`Tan(number)`
+>`Tan(Array<number>)`
 >
 > Example:
 >
->>`Tan(number)`
->> =>
+>>`Tan(1)`
+>> => 1.5574077246549023
 >
 >>`Tan(number)`
 >> =>
 
 Returns the hyperbolic tangent of the specified angle.
->`TanH(number)` or `TanH(Array<number>)`
+>`TanH(number)`
+>`TanH(Array<number>)`
 >
 > Example:
 >
->>`TanH(number)`
->> =>
+>>`TanH(1)`
+>> => 0.76159415595576485
 >
 >>`TanH(number)`
 >> =>
 
 Calculates the integral part of a specified decimal number.
->`Truncate(number)` or `Truncate(Array<number>)`
+>`Truncate(number)`
+>`Truncate(Array<number>)`
 >
 > Example:
 >
->>`Truncate(number)` 
->> =>
+>>`Truncate(1.234)` 
+>> => 1
 >
 >>`Truncate(number)` 
 >> =>
@@ -428,12 +474,15 @@ Calculates the infinity norm of the vector.
 >> =>
 
 Returns the greatest common divisor ( `gcd` ) of two integers using Euclid's algorithm.
->`Gcd(number, number)`  or `Gcd(Array<number>, number)`  or `Gcd(number, Array<number>)`  or `Gcd(Array<number>, Array<number>)`
+>`Gcd(number, number)`
+>`Gcd(Array<number>, number)`
+>`Gcd(number, Array<number>)`
+>`Gcd(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Gcd(number, number)`
->> =>
+>>`Gcd(10, 5)`
+>> => 5
 >
 >>`Gcd(number, number)`
 >> =>
@@ -445,12 +494,15 @@ Returns the greatest common divisor ( `gcd` ) of two integers using Euclid's alg
 >> =>
 
 Returns the least common multiple ( `lcm` ) of two integers using Euclid's algorithm.
->`Lcm(number, number)` or `Lcm(Array<number>, number)` or `Lcm(number, Array<number>)` or `Lcm(Array<number>, Array<number>)`
+>`Lcm(number, number)`
+>`Lcm(Array<number>, number)`
+>`Lcm(number, Array<number>)`
+>`Lcm(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Lcm(number, number)`
->> =>
+>>`Lcm(10, 5)`
+>> => 10
 >
 >>`Lcm(number, number)`
 >> =>
@@ -470,12 +522,15 @@ Computes the dot product between two vectors.
 >> =>
 
 Computes the binomial coefficient: n choose k.
->`Binomial(number, number)` or `Binomial(Array<number>, number)` or `Binomial(number, Array<number>)` or `Binomial(Array<number>, Array<number>)`
+>`Binomial(number, number)`
+>`Binomial(Array<number>, number)`
+>`Binomial(number, Array<number>)`
+>`Binomial(Array<number>, Array<number>)`
 >
 > Example:
 >
->>`Binomial(number, number)`
->> =>
+>>`Binomial(3, 2)`
+>> => 3
 >
 >>`Binomial(number, number)`
 >> =>
@@ -487,133 +542,145 @@ Computes the binomial coefficient: n choose k.
 >> =>
 
 Trigonometric principal Arc Cotangent in radian
->`ACot(number)` or `ACot(Array<number>)`
+>`ACot(number)`
+>`ACot(Array<number>)`
 >
 > Example:
 >
->>`ACot(number)`
->> =>
+>>`ACot(1)`
+>> => 0.78539816339744828
 >
 >>`ACot(number)`
 >> =>
 
 Hyperbolic Area Cotangent
->`ACotH(number)` or `ACotH(Array<number>)`
+>`ACotH(number)`
+>`ACotH(Array<number>)`
 >
 > Example:
 >
->>`ACotH(number)`
->> =>
+>>`ACotH(10)`
+>> => 0.10033534773107562
 >
 >>`ACotH(number)`
 >> =>
 
 Trigonometric principal Arc Cosecant of this `Complex` number.
->`ACsc(number)` or `ACsc(Array<number>)`
+>`ACsc(number)`
+>`ACsc(Array<number>)`
 >
 > Example:
 >
->>`ACsc(number)`
->> =>
+>>`ACsc(1)`
+>> => 1.5707963267948966
 >
 >>`ACsc(number)`
 >> =>
 
 Hyperbolic Area Cosecant
->`ACscH(number)` or `ACscH(Array<number>)`
+>`ACscH(number)`
+>`ACscH(Array<number>)`
 >
 > Example:
 >
->>`ACscH(number)`
->> =>
+>>`ACscH(1)`
+>> => 0.88137358701954294
 >
 >>`ACscH(number)`
 >> =>
 
 Trigonometric principal Arc Secant in radian
->`ASec(number)` or `ASec(Array<number>)`
+>`ASec(number)`
+>`ASec(Array<number>)`
 >
 > Example:
 >
->>`ASec(number)`
->> =>
+>>`ASec(1)`
+>> => 0
 >
 >>`ASec(number)`
 >> =>
 
 Hyperbolic Area Secant
->`ASecH(number)` or `ASecH(Array<number>)`
+>`ASecH(number)`
+>`ASecH(Array<number>)`
 >
 > Example:
 >
->>`ASecH(number)`
->> =>
+>>`ASecH(1)`
+>> => 0
 >
 >>`ASecH(number)`
 >> =>
 
 Trigonometric Cotangent of an angle in radian, or adjacent / opposite. Reciprocal of the tangent.
->`Cot(number)` or `Cot(Array<number>)`
+>`Cot(number)`
+>`Cot(Array<number>)`
 >
 > Example:
 >
->>`Cot(number)`
->> =>
+>>`Cot(1)`
+>> => 0.64209261593433065
 >
 >>`Cot(number)`
 >> =>
 
 Hyperbolic Cotangent
->`CotH(number)` or `CotH(Array<number>)`
+>`CotH(number)`
+>`CotH(Array<number>)`
 >
 > Example:
 >
->>`CotH(number)`
->> =>
+>>`CotH(1)`
+>> => 1.3130352854993312
 >
 >>`CotH(number)`
 >> =>
 
 Trigonometric Cosecant of an angle in radian, or hypotenuse / opposite. Reciprocal of the sine.
->`Csc(number)` or `Csc(Array<number>)`
+>`Csc(number)`
+>`Csc(Array<number>)`
 >
 > Example:
 >
->>`Csc(number)`
->> =>
+>>`Csc(1)`
+>> => 1.1883951057781212
 >
 >>`Csc(number)`
 >> =>
 
 Hyperbolic Cosecant
->`CscH(number)` or `CscH(Array<number>)`
+>`CscH(number)`
+>`CscH(Array<number>)`
 >
 > Example:
 >
->>`CscH(number)`
->> =>
+>>`CscH(1)`
+>> => 0.85091812823932156
 >
 >>`CscH(number)`
 >> =>
 
 Trigonometric Secant of an angle in radian, or hypotenuse / adjacent. Reciprocal of the cosine.
->`Sec(number)` or `Sec(Array<number>)`
+>`Sec(number)`
+>`Sec(Array<number>)`
 >
 > Example:
 >
->>`Sec(number)`
->> =>
+>>`Sec(1)`
+>> => 1.8508157176809255
 >
 >>`Sec(number)`
 >> =>
 
 Hyperbolic Secant
->`SecH(number)` or `SecH(Array<number>)`
+>`SecH(number)`
+>`SecH(Array<number>)`
 >
 > Example:
 >
->>`SecH(number)`
->> =>
+>>`SecH(1)`
+>> => 0.64805427366388546
 >
 >>`SecH(number)`
 >> =>
@@ -692,11 +759,11 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >
 > Example:
 >
->>`Concat(string, string)`
->> =>
+>>`Concat("a", "bc")`
+>> => "abc"
 >
->>`Concat(string, string)`
->> =>
+>>`Concat([1], [2,3])`
+>> => [1,2,3]
 
 
 >`Count(string)`
@@ -704,11 +771,11 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >
 > Example:
 >
->>`Count(string)`
->> =>
+>>`Count("abc")`
+>> => 3
 >
->>`Count(string)`
->> =>
+>>`Count([1,2])`
+>> => 2
 
 
 >`Distinct(string)`
@@ -716,11 +783,11 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >
 > Example:
 >
->>`Distinct(string)`
->> =>
+>>`Distinct("abca")`
+>> => "abc"
 >
->>`Distinct(string)`
->> =>
+>>`Distinct([1,2,3,1])`
+>> => [1,2,3]
 
 
 >`Difference()`
@@ -736,11 +803,11 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >
 > Example:
 >
->>
->> =>
+>>`HasDuplicates("abca")`
+>> => true
 >
->>
->> =>
+>>`HasDuplicates([1,2,3,1])`
+>> => true
 
 >`DateTime()`
 >
@@ -766,69 +833,74 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >>
 
 
->`Lower(string)` or `Lower(Array<string>)`
+>`Lower(string)`
+>`Lower(Array<string>)`
 >
 > Example:
 >
->>
->> =>
+>>`Upper("ABC")`
+>> => "abc"
 >
->>
->> =>
+>>`Upper(["A", "B"])`
+>> => ["a","b"]
 
 
->`Reverse(string)` or `Reverse(Array<object>)`
+>`Reverse(string)`
+>`Reverse(Array<object>)`
 >
 > Example:
 >
->>
->> =>
+>>`Reverse("abc")`
+>> => "cba"
 >
->>
->> =>
+>>`Reverse([1,2,3])`
+>> => [3,2,1]
 
 
->`Upper(string)` or `Upper(Array<string>)`
+>`Upper(string)`
+>`Upper(Array<string>)`
 >
 > Example:
 >
->>
->> =>
+>>`Upper("abc")`
+>> => "ABC"
 >
->>
->> =>
+>>`Upper(["a","b"])`
+>> => ["A", "B"]
 
 
 >`HasAny(Array<object>)`
 >
 > Example:
 >
->>
->> =>
+>>`HasAny([])`
+>> => false
 >
->>
->> =>
+>>`HasAny([1,2])`
+>> => true
 
 
->`Sort(string)` or `Sort(Array<object>)`
+>`Sort(string)`
+>`Sort(Array<object>)`
 >
 > Example:
 >
->>
->> =>
+>>`Sort("acb")`
+>> => "abc"
 >
->>
->> =>
+>>`Sort([2,3,1])`
+>> => [1,2,3]
 
 
->`Trim(string)` or `Trim(Array<object>)`
+>`Trim(string)`
+>`Trim(Array<object>)`
 >
 > Example:
 >
->>
->> =>
+>>`Trim("  aa ")`
+>> => "aa"
 >
->>
+>>`Trim(Array<object>)`
 >> =>
 
 ## Check Type Functions
@@ -837,56 +909,56 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >
 > Example:
 >
->>
->> =>
+>>`IsString(123)`
+>> => false
 
 
 >`IsNumber(object)`
 >
 > Example:
 >
->>
->> =>
+>>`IsNumber("123")`
+>> => false
 
 
 >`IsBoolean(object)`
 >
 > Example:
 >
->>
->> =>
+>>`IsBoolean(true)`
+>> => true
 
 
 >`IsDatetime(object)`
 >
 > Example:
 >
->>
->> =>
+>>`IsDatetime(123)`
+>> => false
 
 
 >`IsArray(object)`
 >
 > Example:
 >
->>
->> =>
+>>`IsArray([1,2])`
+>> => true
 
 
 >`IsNull(object)`
 >
 > Example:
 >
->>
->> =>
+>>`IsNull(123)`
+>> => false
 
 
 >`IsWhitespace(string)`
 >
 > Example:
 >
->>
->> =>
+>>`IsWhitespace("   asda")`
+>> => false
 
 ## Converter Functions
 
@@ -894,128 +966,146 @@ Estimates the unbiased population variance from the provided samples. On a datas
 >
 > Example:
 >
->>
->> =>
+>>`ToNumber("123")`
+>> => 123
 
 
 >`ToString(object)`
 >
 > Example:
 >
->>
->> =>
+>>`ToString(123)`
+>> => "123"
 
 
 >`ToBoolean(object)`
 >
 > Example:
 >
->>
->> =>
+>>`ToBoolean(1)`
+>> => true
 
 
 >`ToArray(object)`
 >
 > Example:
 >
->>
->> =>
+>>`ToArray("Test")`
+>> => ["T","e","s","t"]
 
 Converts a degree (360-periodic) angle to a grad (400-periodic) angle.
->`DegreeToGrad(number)` or `DegreeToGrad(number)`
+>`DegreeToGrad(number)`
+>`DegreeToGrad(Array<number>)`
 >
 > Example:
 >
->>
+>>`DegreeToGrad(number)`
 >> =>
 >
->>
+>>`DegreeToGrad(Array<number>)`
 >> =>
 
 Converts a degree (360-periodic) angle to a radian (2*Pi-periodic) angle.
->`DegreeToRadian(number)` or `DegreeToRadian(Array<number>)`
+>`DegreeToRadian(number)`
+>`DegreeToRadian(Array<number>)`
 >
 > Example:
 >
->>
+>>`DegreeToRadian(number)`
 >> =>
 >
->>
+>>`DegreeToRadian(Array<number>)`
 >> =>
 
 Converts a grad (400-periodic) angle to a degree (360-periodic) angle.
->`GradToDegree(number)` or `GradToDegree(Array<number>)`
+>`GradToDegree(number)`
+>`GradToDegree(Array<number>)`
 >
 > Example:
 >
->>
+>>`GradToDegree(number)`
 >> =>
 >
->>
+>>`GradToDegree(Array<number>)`
 >> =>
 
 Converts a grad (400-periodic) angle to a radian (2*Pi-periodic) angle.
->`GradToRadian(number)` or `GradToRadian(Array<number>)`
+>`GradToRadian(number)`
+>`GradToRadian(Array<number>)`
 >
 > Example:
 >
->>
+>>`GradToRadian(number)`
 >> =>
 >
->>
+>>`GradToRadian(Array<number>)`
 >> =>
 
 Converts a radian (2*Pi-periodic) angle to a degree (360-periodic) angle.
->`RadianToDegree(number)` or `RadianToDegree(Array<number>)`
+>`RadianToDegree(number)`
+>`RadianToDegree(Array<number>)`
 >
 > Example:
 >
->>
+>>`RadianToDegree(number)`
 >> =>
 >
->>
+>>`RadianToDegree(Array<number>)`
 >> =>
 
 Converts a radian (2*Pi-periodic) angle to a grad (400-periodic) angle.
->`RadianToGrad(number)` or `RadianToGrad(Array<number>)`
+>`RadianToGrad(number)`
+>`RadianToGrad(Array<number>)`
 >
 > Example:
 >
->>
+>>`RadianToGrad(number)`
 >> =>
 >
->>
+>>`RadianToGrad(Array<number>)`
 >> =>
 
 
 ## Random functions
 
->`RndDecimal(number)` or `RndDecimal(number, number)` or `RndDecimal(number, number, number)`
+>`RndDecimal()`
+>`RndDecimal(number)`
+>`RndDecimal(number, number)`
+>`RndDecimal(number, number, number)`
 >
 > Example:
 >
->>
->> =>
+>>`RndDecimal()`
+>> => A random integer number
 >
->>
->> =>
+>>`RndDecimal(count)`
+>> => An array with **count** of random integer numbers
 >
->>
->> =>
+>>`RndDecimal(min, max)`
+>> => A random integer number between **min** (including) and **max** (excluding)
+>
+>>`RndDecimal(count, min, max)`
+>> => An array with **count** of random integer numbers between **min** (including) and **max** (excluding)
 
 
->`RndInteger(number)` or `RndInteger(number, number)` or `RndInteger(number, number, number)`
+>`RndInteger()`
+>`RndInteger(number)`
+>`RndInteger(number, number)`
+>`RndInteger(number, number, number)`
 >
 > Example:
 >
->>
->> =>
+>>`RndInteger()`
+>> => A random decimal number
 >
->>
->> =>
+>>`RndInteger(number)`
+>> => An array with **count** of random decimal numbers
 >
->>
->> =>
+>>`RndInteger(number, number)`
+>> => A random decimal number between **min** (including) and **max** (excluding)
+>
+>>`RndInteger(number, number, number)`
+>> => An array with **count** of random decimal numbers between **min** (including) and **max** (excluding)
 
 
 ### Credits
