@@ -1111,10 +1111,12 @@ Converts a radian (2*Pi-periodic) angle to a grad (400-periodic) angle.
 
 The indexing and slicing of an array work nearly like in python:
 >>`array[2]`  => return the second element
+>
 >>`array[-1]` => returns the last element
 
 For the next examples, the first argument is the "index" the second is the "count" and the third is the "step". The step can't be negative.
 >>`array[2:5]` => returns an array with the second, third and fourth element
+>
 >>`array[1:6:2] => returns array with the first, third and fifth element
 
 
