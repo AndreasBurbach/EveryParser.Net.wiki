@@ -1,7 +1,126 @@
+# Documentation of Syntax
 
+## General calculations
 
+Addition of two values:
 
+>>`1 + 2` or `x + y`
 
+Subtraction of two values:
+
+>>`1 - 2` or `x - y`
+
+Multiplication of two values:
+
+>>`1 * 2` or `x * y`
+
+Division of two values:
+
+>>`1 / 2` or `x / y`
+
+Integer division of two values:
+
+>>`1 // 2` or `x // y`
+
+Modulo of a value:
+
+>>`5 % 2` or `x % y`
+
+Power of a value:
+
+>>`3 ** 2` or `x ** y`
+
+Negatiation of a number value:
+
+>>`-5` or `-x`
+
+Factorial of a number value:
+
+>>`!5`
+
+## Bit-Operations
+
+Bitwise Not
+
+>>`~5` or `~x`
+
+Bit-Shift left
+
+>>`5 << 2`
+
+Bit-Shift right
+
+>>`4 >> 2`
+
+Bit-Or
+
+>>`4 | 2`
+
+Bit-And
+
+>>`4 & 2`
+
+## Boolean Operations
+
+Boolean And
+
+>>`true && false`
+
+Boolean Or
+
+>>`true || false`
+
+Boolean XOr
+
+>>`true ^ false`
+
+Boolean equal
+
+>>`5 == 4`
+
+Boolean equal ignore case
+
+>>`"abc" =i "ABC"`
+
+Boolean not equal
+
+>>`5 != 4`
+
+Boolean not equal ignore case
+
+>>`"abc" !=i "ABC"`
+
+Boolean lower
+
+>>`5 < 4`
+
+Boolean lower equal
+
+>>`5 <= 4`
+
+Boolean upper
+
+>>`5 > 4`
+
+Boolean upper equal
+
+>>`5 >= 4`
+
+Boolean not
+
+>>`not true`
+
+Boolean array or string contains value
+
+>>`"a" in "array"`
+>
+>>`1 in [1,2,3]`
+
+Boolean array or string not contains value
+
+>>`"a" not in "array"`
+>
+>>`1 not in [1,2,3]`
 
 ## Constants
 ### Math constants
