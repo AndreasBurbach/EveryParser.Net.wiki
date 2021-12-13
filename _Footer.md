@@ -1107,6 +1107,16 @@ Converts a radian (2*Pi-periodic) angle to a grad (400-periodic) angle.
 >>`RndInteger(number, number, number)`
 >> => An array with **count** of random decimal numbers between **min** (including) and **max** (excluding)
 
+## Array Indexing/Slicing
+
+The indexing and slicing of an array work nearly like in python:
+>>`array[2]`  => return the second element
+>>`array[-1]` => returns the last element
+
+For the next examples, the first argument is the "index" the second is the "count" and the third is the "step". The step can't be negative.
+>>`array[2:5]` => returns an array with the second, third and fourth element
+>>`array[1:6:2] => returns array with the first, third and fifth element
+
 
 ### Credits
 Some of the descriptions are from the [Microsoft](https://docs.microsoft.com/de-de/dotnet/api/system.math) and [Math.Net](https://numerics.mathdotnet.com/api/MathNet.Numerics/) documentations, cause the functions based on their implementations.
