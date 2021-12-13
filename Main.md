@@ -1226,6 +1226,11 @@ Converts a radian (2*Pi-periodic) angle to a grad (400-periodic) angle.
 >>`RndInteger(number, number, number)`
 >> => An array with **count** of random decimal numbers between **min** (including) and **max** (excluding)
 
+## Array Creation
+
+To create an array, just write the array like in javascript or python:
+>>`[1,2,3,4,5]` creates an array with 1 to 5
+
 ## Array Indexing/Slicing
 
 The indexing and slicing of an array work nearly like in python:
