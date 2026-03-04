@@ -3,6 +3,7 @@
 Percent values:
 
 >`5%` will be read as `0.05`
+>
 >`34.56%` will be read as `0.3456`
 
 ## General calculations
